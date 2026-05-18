@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechBooks BW - Catalog</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <img src="techlogo.png" alt="TechBooks BW Logo" height="40" class="d-inline-block align-text-top me-2">
+                TECHBOOKS BW
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="catalog.html">Catalog</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="sell.html">Sell</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="auth.html">Login/Sign-up</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="feedback.html">Feedback</a>
+                         <li class="nav-item">
+                            <a class="nav-link" href="policy.html">Policy</a>
+                        </li>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <aside class="uni-filter">
+        <div class="container">
+            <h2 class="mb-4">Purchase by University & Module</h2>
+            <fieldset class="mb-4">
+                <legend>University</legend>
+                <button class="btn btn-outline-primary" type="button">All</button>
+                <button class="btn btn-outline-primary" type="button">UB</button>
+                <button class="btn btn-outline-primary" type="button">BAC</button>
+                <button class="btn btn-outline-primary" type="button">BIUST</button>
+            </fieldset>
+            <fieldset>
+                <legend>Module</legend>
+                <button class="btn btn-outline-secondary" type="button">All</button>
+                <button class="btn btn-outline-secondary" type="button">C#</button>
+                <button class="btn btn-outline-secondary" type="button">Python</button>
+                <button class="btn btn-outline-secondary" type="button">Networking</button>
+                <button class="btn btn-outline-secondary" type="button">Databases</button>
+            </fieldset>
+        </div>
+    </aside>
+
+    <main class="container my-5">
+        <h2 class="text-center mb-4">Book Catalog</h2>
+        <div class="row g-4">
+            <article class="col-md-3">
+                <div class="card book-card">
+                    <img src="https://via.placeholder.com/300x400?text=C%23+Book+1" alt="C# Book 1 Cover" width="300" height="400">
+                    <div class="card-body">
+                        <h5 class="card-title">Advanced C# Programming</h5>
+                        <p class="card-text">UB · Computer Science</p>
+                        <p class="card-text text-white"><strong>P170</strong></p>
+                        <a href="#" class="btn btn-primary">Add to Cart</a>
+                    </div>
+                </div>
+            </article>
+            <article class="col-md-3">
+                <div class="card book-card">
+                    <img src="https://via.placeholder.com/300x400?text=Python+Book+1" alt="Python Book 1 Cover" width="300" height="400">
+                    <div class="card-body">
+                        <h5 class="card-title">Python Machine Learning</h5>
+                        <p class="card-text">BIUST · Engineering</p>
+                        <p class="card-text text-white"><strong>P220</strong></p>
+                        <a href="#" class="btn btn-primary">Add to Cart</a>
+                    </div>
+                </div>
+            </article>
+            <article class="col-md-3">
+                <div class="card book-card">
+                    <img src="https://via.placeholder.com/300x400?text=Networking+Book+1" alt="Networking Book 1 Cover" width="300" height="400">
+                    <div class="card-body">
+                        <h5 class="card-title">Computer Networking</h5>
+                        <p class="card-text">BAC · IT</p>
+                        <p class="card-text text-white"><strong>P195</strong></p>
+                        <a href="#" class="btn btn-primary">Add to Cart</a>
+                    </div>
+                </div>
+            </article>
+            <article class="col-md-3">
+                <div class="card book-card">
+                    <img src="https://via.placeholder.com/300x400?text=Databases+Book+1" alt="Databases Book 1 Cover" width="300" height="400">
+                    <div class="card-body">
+                        <h5 class="card-title">Database Design</h5>
+                        <p class="card-text">UB · Information Systems</p>
+                        <p class="card-text text-white"><strong>P140</strong></p>
+                        <a href="#" class="btn btn-primary">Add to Cart</a>
+                    </div>
+                </div>
+            </article>
+            <article class="col-md-3">
+                <div class="card book-card">
+                    <img src="https://via.placeholder.com/300x400?text=C%23+Book+2" alt="C# Book 2 Cover" width="300" height="400">
+                    <div class="card-body">
+                        <h5 class="card-title">C# for Beginners</h5>
+                        <p class="card-text">BAC · Computer Science</p>
+                        <p class="card-text text-white"><strong>P130</strong></p>
+                        <a href="#" class="btn btn-primary">Add to Cart</a>
+                    </div>
+                </div>
+            </article>
+            <article class="col-md-3">
+                <div class="card book-card">
+                    <img src="https://via.placeholder.com/300x400?text=Python+Book+2" alt="Python Book 2 Cover" width="300" height="400">
+                    <div class="card-body">
+                        <h5 class="card-title">Python Data Structures</h5>
+                        <p class="card-text">BIUST · Computer Science</p>
+                        <p class="card-text text-white"><strong>P165</strong></p>
+                        <a href="#" class="btn btn-primary">Add to Cart</a>
+                    </div>
+                </div>
+            </article>
+            <article class="col-md-3">
+                <div class="card book-card">
+                    <img src="https://via.placeholder.com/300x400?text=Networking+Book+2" alt="Networking Book 2 Cover" width="300" height="400">
+                    <div class="card-body">
+                        <h5 class="card-title">Network Security</h5>
+                        <p class="card-text">UB · Cybersecurity</p>
+                        <p class="card-text text-white"><strong>P235</strong></p>
+                        <a href="#" class="btn btn-primary">Add to Cart</a>
+                    </div>
+                </div>
+            </article>
+            <article class="col-md-3">
+                <div class="card book-card">
+                    <img src="https://via.placeholder.com/300x400?text=Databases+Book+2" alt="Databases Book 2 Cover" width="300" height="400">
+                    <div class="card-body">
+                        <h5 class="card-title">SQL Fundamentals</h5>
+                        <p class="card-text">BAC · Data Science</p>
+                        <p class="card-text text-white"><strong>P180</strong></p>
+                        <a href="#" class="btn btn-primary">Add to Cart</a>
+                    </div>
+                </div>
+            </article>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4">
+                    <h5>TechBooks BW</h5>
+                    <p>Connecting Botswana university students with affordable digital technical books.</p>
+                </div>
+                <div class="col-md-4">
+                    <h5>Contact Info</h5>
+                    <div class="contact-info">
+                        <p>Gaborone, Botswana</p>
+                        <p>Email: info@techbooksbw.com</p>
+                        <p>Phone: +267 123 4567</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <h5>Follow Us</h5>
+                    <div class="social-links">
+                        <a href="#" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                    <p><a href="#" class="text-white">GitHub Repository</a></p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+</body>
+</html>
